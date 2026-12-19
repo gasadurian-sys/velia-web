@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velia.uy/sitemap.xml
