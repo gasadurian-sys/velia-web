@@ -11,7 +11,11 @@ app.velia.uy    → repositorio app-gestion (portal y gestión)
 
 | Archivo | Para qué |
 |---|---|
-| `index.html` | La página (servicios, cómo trabajamos, portal, preguntas, contacto) |
+| `index.html` | Portada (servicios, pantallas, clientes, portal, preguntas, contacto) |
+| `camaras-de-seguridad/`, `alarmas/`, `pantallas-publicitarias/`, `redes-wifi/`, `control-de-acceso/`, `soporte-it/` | Una página por servicio, para aparecer en búsquedas específicas |
+| `assets/fuentes/` | Fuentes Inter y Quicksand alojadas en el sitio (más rápido, sin Google Fonts) |
+| `assets/og/` | Imagen para compartir de cada página de servicio |
+| `manifest.webmanifest` | Nombre e íconos del sitio para celulares |
 | `privacidad.html` | Política de privacidad (Ley 18.331) |
 | `404.html` | Página de «no encontrada» |
 | `assets/app.js` | **Configuración** (WhatsApp, Instagram, LinkedIn, correo) y el formulario |
@@ -75,7 +79,19 @@ linkedin:  'https://www.linkedin.com/company/…',
 
 Lo que esté vacío no se muestra. Al completarlos aparecen el botón flotante de WhatsApp, los íconos del pie y el vínculo de las redes para Google.
 
-## 5. Google
+## 5. Posicionamiento (lo que se hace fuera del código)
+
+Lo que más pesa para aparecer en Google cuando alguien busca «cámaras de seguridad Montevideo» o «alarmas Uruguay»:
+
+1. **Perfil de Empresa de Google** (business.google.com) — lo más importante para búsquedas locales y Maps. Categoría principal *Servicio de sistemas de seguridad*; secundarias *Servicio de instalación de cámaras de seguridad*, *Servicio de reparación de computadoras*. Web `https://velia.uy`, teléfono, zona de servicio, horarios, fotos reales de instalaciones y una publicación por semana.
+2. **Reseñas en Google**: pide a cada cliente conforme que deje una reseña (manda el enlace del perfil por WhatsApp al cerrar el ticket). Responde todas.
+3. **Search Console**: verifica `velia.uy`, envía `sitemap.xml` y usa *Inspección de URL → Solicitar indexación* para la portada y las 6 páginas de servicio.
+4. **Bing Webmaster Tools** (bing.com/webmasters): importa la propiedad desde Search Console (también alimenta a ChatGPT y Copilot).
+5. **Mismos datos en todos lados**: nombre «Velia», `velia.uy`, el mismo teléfono y correo en Google, Instagram, LinkedIn, Facebook y directorios.
+6. **Enlaces hacia velia.uy**: bio de Instagram, página de LinkedIn, firma de correo, datanet.uy (un enlace «Ahora somos Velia»), y clientes o proveedores que puedan enlazarte.
+7. **Redes**: al compartir cualquier página de velia.uy aparece una tarjeta con imagen y título. Publica trabajos reales (con permiso) enlazando a la página del servicio, por ejemplo `velia.uy/camaras-de-seguridad/`.
+
+## 6. Google
 
 1. **Google Search Console** (search.google.com/search-console) → *Agregar propiedad* → *Dominio* `velia.uy` → verifica con el registro TXT que te da → *Sitemaps* → `sitemap.xml`.
 2. **Perfil de Empresa de Google** (business.google.com): crea «Velia» con la categoría *Servicio de sistemas de seguridad*, la web `https://velia.uy` y tus horarios. Es lo que más ayuda a aparecer en búsquedas locales y en Maps.

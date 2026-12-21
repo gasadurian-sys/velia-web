@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Velia · Alarmas, cámaras de seguridad y soporte IT en Uruguay</title>
-<meta name="description" content="Instalación de alarmas autogestionadas, cámaras de seguridad (CCTV), redes Wi-Fi, control de acceso, pantallas de publicidad y soporte informático para hogares, comercios y empresas en Uruguay. Pide tu presupuesto online.">
-<meta name="keywords" content="alarmas Uruguay, cámaras de seguridad Uruguay, CCTV, alarma autogestionada, soporte IT, redes wifi, control de acceso, instalación de cámaras, pantallas de publicidad, cartelería digital, menú digital, Montevideo">
+<title>Velia · Cámaras, alarmas y soporte IT en Uruguay</title>
+<meta name="description" content="Videovigilancia Hikvision, alarmas, redes Wi-Fi, pantallas de publicidad y soporte IT para hogares y empresas en Uruguay. Pide tu presupuesto online.">
+<meta name="keywords" content="alarmas Uruguay, cámaras de seguridad Uruguay, CCTV, alarma autogestionada, soporte IT, redes wifi, control de acceso, instalación de cámaras, pantallas de publicidad, cartelería digital, menú digital, Hikvision Uruguay, instalador Hikvision, videovigilancia, sistemas de alarmas, Montevideo">
 <link rel="canonical" href="https://velia.uy/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#111214">
@@ -30,11 +30,11 @@
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://mkxtfkklgqonndczyfgv.supabase.co" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fuentes/quicksand-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/estilo.css">
 <script>document.documentElement.classList.remove('no-js')</script>
 
@@ -52,6 +52,8 @@
       "description": "Instalación de alarmas autogestionadas, cámaras de seguridad, redes Wi-Fi, control de acceso, consultoría y soporte informático para hogares y empresas en Uruguay.",
       "url": "https://velia.uy/",
       "logo": "https://velia.uy/icons/icon-512.png",
+      "brand": { "@type": "Brand", "name": "Hikvision" },
+      "knowsAbout": ["Videovigilancia", "Cámaras de seguridad", "Alarmas", "Control de acceso", "Redes Wi-Fi", "Cartelería digital", "Soporte informático"],
       "image": "https://velia.uy/assets/og-velia.png",
       "email": "contacto.datanetuy@gmail.com",
       "telephone": "+598 91 252 737",
@@ -64,8 +66,8 @@
         "@type": "OfferCatalog",
         "name": "Servicios de seguridad electrónica e IT",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de alarmas autogestionadas" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de cámaras de seguridad y CCTV" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas de alarmas autogestionadas" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas de videovigilancia y cámaras de seguridad (Hikvision)" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes, cableado y Wi-Fi" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Control de acceso" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pantallas de publicidad y cartelería digital", "description": "TV de 55 pulgadas o más, horizontal o vertical, con reproductor que pasa en bucle videos e imágenes de promociones y menús." } },
@@ -167,6 +169,7 @@
       </div>
       <ul class="checks">
         <li><svg><use href="#i-check"/></svg>Presupuesto detallado por escrito</li>
+        <li><svg><use href="#i-check"/></svg>Equipos Hikvision</li>
         <li><svg><use href="#i-check"/></svg>Seguimiento online de cada caso</li>
         <li><svg><use href="#i-check"/></svg>Hogares y empresas</li>
       </ul>
@@ -174,20 +177,19 @@
 
     <div class="maq" aria-hidden="true">
       <div class="tel">
-        <div class="tel-cab"><b>Mi casa</b><span>Hoy · 21:42</span></div>
+        <div class="tel-cab"><b>Mi casa</b><span id="tel-hora">Hoy · 21:42</span></div>
         <div class="estado">
           <div class="esc"><svg><use href="#i-alarma"/></svg></div>
           <div><small>Alarma</small><strong>Activada · todo en orden</strong></div>
         </div>
         <div class="camaras">
-          <div class="cam"><div class="sil"></div><b>EN VIVO</b><span>Entrada</span></div>
-          <div class="cam"><div class="sil"></div><b>EN VIVO</b><span>Garaje</span></div>
-          <div class="cam"><div class="sil"></div><span>Patio</span></div>
-          <div class="cam"><div class="sil"></div><span>Living</span></div>
+          <div class="cam"><canvas data-escena="entrada" width="240" height="150"></canvas><b>EN VIVO</b><i class="ts" data-cam="1"></i><span>Entrada</span></div>
+          <div class="cam"><canvas data-escena="garaje" width="240" height="150"></canvas><b>EN VIVO</b><i class="ts" data-cam="2"></i><span>Garaje</span></div>
+          <div class="cam"><canvas data-escena="patio" width="240" height="150"></canvas><b>EN VIVO</b><i class="ts" data-cam="3"></i><span>Patio</span></div>
+          <div class="cam"><canvas data-escena="living" width="240" height="150"></canvas><b>EN VIVO</b><i class="ts" data-cam="4"></i><span>Living</span></div>
         </div>
         <div class="aviso"><span class="n">R-2026</span><div><b>Ampliación de cámaras</b><small>Presupuesto enviado · listo para aprobar</small></div></div>
       </div>
-      <div class="flota"><i><svg><use href="#i-check"/></svg></i><div><b>Técnico en camino</b><small>Tu caso fue asignado</small></div></div>
     </div>
   </div>
 </section>
@@ -207,52 +209,56 @@
   <div class="c">
     <div class="cab rev">
       <span class="eti">Servicios</span>
-      <h2 id="h-serv">Seguridad e informática, con un solo equipo</h2>
+      <h2 id="h-serv">Videovigilancia, alarmas e informática, con un solo equipo</h2>
       <p>Diseñamos, instalamos y mantenemos. Un solo proveedor para que todo funcione junto: la alarma, las cámaras, la red que las conecta y las computadoras de tu negocio.</p>
     </div>
     <div class="grid3">
       <article class="tarj rev">
         <div class="ico"><svg><use href="#i-alarma"/></svg></div>
-        <h3>Alarmas autogestionadas</h3>
-        <p>Las controlas desde el celular y los avisos te llegan al instante, sin depender de una central de monitoreo.</p>
+        <h3><a class="tit-enl" href="/alarmas/">Sistemas de alarmas</a></h3>
+        <p>Alarmas autogestionadas: las controlas desde el celular y los avisos te llegan al instante, sin depender de una central de monitoreo.</p>
         <ul><li>Sensores de movimiento y aberturas</li><li>Sirena y avisos en la app</li><li>Activación por horarios o zonas</li></ul>
-        <button class="enl" data-tipo="presupuesto" data-cat="Alarma">Cotizar alarma <svg><use href="#i-flecha"/></svg></button>
+        <div class="enls"><button class="enl" data-tipo="presupuesto" data-cat="Alarma">Cotizar alarma <svg><use href="#i-flecha"/></svg></button><a class="enl enl-2" href="/alarmas/">Más información</a></div>
       </article>
       <article class="tarj rev">
         <div class="ico"><svg><use href="#i-camara"/></svg></div>
-        <h3>Cámaras de seguridad</h3>
-        <p>Imagen nítida de día y de noche, grabación continua o por movimiento, y acceso desde cualquier lugar.</p>
-        <ul><li>Cámaras IP y CCTV</li><li>Visión nocturna y grabador</li><li>Ver en vivo desde el celular</li></ul>
-        <button class="enl" data-tipo="presupuesto" data-cat="Cámaras / CCTV">Cotizar cámaras <svg><use href="#i-flecha"/></svg></button>
+        <h3><a class="tit-enl" href="/camaras-de-seguridad/">Sistemas de videovigilancia</a></h3>
+        <p>Cámaras con imagen nítida de día y de noche, grabación continua o por movimiento, y acceso desde cualquier lugar.</p>
+        <ul><li>Equipos Hikvision, IP y CCTV</li><li>Visión nocturna y grabador</li><li>Ver en vivo desde el celular</li></ul>
+        <div class="enls"><button class="enl" data-tipo="presupuesto" data-cat="Cámaras / CCTV">Cotizar cámaras <svg><use href="#i-flecha"/></svg></button><a class="enl enl-2" href="/camaras-de-seguridad/">Más información</a></div>
       </article>
       <article class="tarj rev">
         <div class="ico"><svg><use href="#i-wifi"/></svg></div>
         <h3>Redes y Wi-Fi</h3>
         <p>Wi-Fi que llega a todos los rincones y una red ordenada y segura para tu casa u oficina.</p>
         <ul><li>Cableado estructurado</li><li>Wi-Fi mallado (mesh)</li><li>Routers, switches y firewall</li></ul>
-        <button class="enl" data-tipo="presupuesto" data-cat="Red / Wi-Fi">Cotizar red <svg><use href="#i-flecha"/></svg></button>
+        <div class="enls"><button class="enl" data-tipo="presupuesto" data-cat="Red / Wi-Fi">Cotizar red <svg><use href="#i-flecha"/></svg></button><a class="enl enl-2" href="/redes-wifi/">Más información</a></div>
       </article>
       <article class="tarj rev">
         <div class="ico"><svg><use href="#i-acceso"/></svg></div>
         <h3>Control de acceso</h3>
         <p>Decide quién entra y cuándo, con registro de cada ingreso.</p>
         <ul><li>Tarjeta, código o huella</li><li>Cerraduras electrónicas</li><li>Porteros y videoporteros</li></ul>
-        <button class="enl" data-tipo="presupuesto" data-cat="Control de acceso">Cotizar acceso <svg><use href="#i-flecha"/></svg></button>
+        <div class="enls"><button class="enl" data-tipo="presupuesto" data-cat="Control de acceso">Cotizar acceso <svg><use href="#i-flecha"/></svg></button><a class="enl enl-2" href="/control-de-acceso/">Más información</a></div>
       </article>
       <article class="tarj rev">
         <div class="ico"><svg><use href="#i-soporte"/></svg></div>
         <h3>Soporte informático</h3>
         <p>Computadoras, impresoras, correo y respaldos funcionando, con mantenimiento preventivo.</p>
         <ul><li>Soporte presencial y remoto</li><li>Correo, respaldos y antivirus</li><li>Mantenimiento mensual</li></ul>
-        <button class="enl" data-tipo="problema" data-cat="Soporte IT">Pedir soporte <svg><use href="#i-flecha"/></svg></button>
+        <div class="enls"><button class="enl" data-tipo="problema" data-cat="Soporte IT">Pedir soporte <svg><use href="#i-flecha"/></svg></button><a class="enl enl-2" href="/soporte-it/">Más información</a></div>
       </article>
       <article class="tarj rev">
         <div class="ico"><svg><use href="#i-consult"/></svg></div>
         <h3>Consultoría IT</h3>
         <p>Te ayudamos a decidir qué conviene comprar e instalar, y a ordenar la tecnología de tu empresa.</p>
         <ul><li>Relevamiento y diagnóstico</li><li>Plan de mejoras por etapas</li><li>Seguridad informática</li></ul>
-        <button class="enl" data-tipo="consulta" data-cat="Otro">Hacer una consulta <svg><use href="#i-flecha"/></svg></button>
+        <div class="enls"><button class="enl" data-tipo="consulta" data-cat="Otro">Hacer una consulta <svg><use href="#i-flecha"/></svg></button><a class="enl enl-2" href="/soporte-it/">Más información</a></div>
       </article>
+    </div>
+    <div class="marcas rev">
+      <div class="marcas-txt"><b>Trabajamos con Hikvision</b><span>Instalamos sistemas de videovigilancia y alarmas con equipos Hikvision, una de las marcas de referencia en seguridad electrónica, y con otras marcas de primer nivel en redes y control de acceso.</span></div>
+      <div class="marcas-chips" aria-label="Marcas"><span class="chip-marca">Hikvision</span><span class="chip-sub">Videovigilancia</span><span class="chip-sub">Alarmas</span><span class="chip-sub">Control de acceso</span></div>
     </div>
   </div>
 </section>
@@ -337,7 +343,7 @@
         <div class="campo ancho"><label for="pz-uso">Para mostrar</label><select id="pz-uso"><option>Menú y precios</option><option>Promociones y publicidad</option><option>Información y novedades</option><option>Un poco de todo</option></select></div>
       </div>
       <button class="btn btn-p" type="button" id="pz-pedir">Pedir presupuesto <svg><use href="#i-flecha"/></svg></button>
-      <small>Completas tus datos en el siguiente paso.</small>
+      <small>Completas tus datos en el siguiente paso · <a href="/pantallas-publicitarias/">Más sobre pantallas</a></small>
     </div>
   </div>
 </section>
@@ -353,6 +359,19 @@
       <div class="pub rev"><h3><svg><use href="#i-tienda"/></svg>Comercios</h3><p>Cámaras en caja y depósito, alarma por horarios y una red confiable para el cobro con tarjeta y el sistema de ventas.</p></div>
       <div class="pub rev"><h3><svg><use href="#i-edificio"/></svg>Empresas</h3><p>Seguridad, red, control de acceso y soporte informático con un solo proveedor, casos numerados y resumen mensual de trabajos.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="sec clientes" aria-labelledby="h-cli">
+  <div class="c">
+    <div class="cab centro rev" style="margin-bottom:32px">
+      <span class="eti">Clientes</span>
+      <h2 id="h-cli">Empresas que confían en nosotros</h2>
+    </div>
+    <ul class="cli-lista rev">
+      <li class="cli" data-cliente="tienda360"><span>Tienda360</span></li>
+      <li class="cli" data-cliente="banred"><span>Banred</span></li>
+    </ul>
   </div>
 </section>
 
@@ -503,7 +522,7 @@
     </div>
     <div>
       <h3>Servicios</h3>
-      <ul><li><a href="#servicios">Alarmas</a></li><li><a href="#servicios">Cámaras de seguridad</a></li><li><a href="#servicios">Redes y Wi-Fi</a></li><li><a href="#servicios">Control de acceso</a></li><li><a href="#pantallas">Pantallas de publicidad</a></li><li><a href="#servicios">Soporte IT</a></li></ul>
+      <ul><li><a href="/camaras-de-seguridad/">Cámaras de seguridad</a></li><li><a href="/alarmas/">Alarmas</a></li><li><a href="/pantallas-publicitarias/">Pantallas de publicidad</a></li><li><a href="/redes-wifi/">Redes y Wi-Fi</a></li><li><a href="/control-de-acceso/">Control de acceso</a></li><li><a href="/soporte-it/">Soporte IT</a></li></ul>
     </div>
     <div>
       <h3>Clientes</h3>
