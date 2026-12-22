@@ -131,3 +131,7 @@
   .tk .est{justify-self:start}
   .barra{grid-template-columns:90px minmax(0,1fr) 22px}
 }
+.pl-precio small{display:block;font:500 .82rem var(--f-txt);color:var(--gris);margin-top:2px}
+.pl-precio{margin-bottom:4px}
+.pl-min{font-size:.88rem;color:var(--verde-2);font-weight:600;margin-bottom:16px}
+.pl-nota{text-align:center;color:var(--gris);font-size:.92rem;margin-top:22px}
