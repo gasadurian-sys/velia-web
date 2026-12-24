@@ -34,9 +34,11 @@
 
 <link rel="preconnect" href="https://mkxtfkklgqonndczyfgv.supabase.co" crossorigin>
 <link rel="preload" href="/assets/fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fuentes/quicksand-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fuentes/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/estilo.css">
 <link rel="stylesheet" href="assets/gestion.css">
+<link rel="stylesheet" href="assets/marca.css">
+<link rel="stylesheet" href="assets/claro.css">
 <script>document.documentElement.classList.remove('no-js')</script>
 
 <!-- Datos estructurados para Google -->
@@ -138,7 +140,7 @@
 
 <header class="top" id="top">
   <div class="c">
-    <a class="marca" href="./" aria-label="Velia, inicio"><img src="assets/logo-blanco-h.svg" alt="Velia" width="112" height="39"></a>
+    <a class="marca" href="./" aria-label="Velia, inicio"><img src="assets/logo-h.svg" alt="Velia" width="112" height="39"></a>
     <nav class="nav" id="nav" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#pantallas">Pantallas</a>
@@ -178,6 +180,7 @@
     </div>
 
     <div class="maq" aria-hidden="true">
+      <svg class="maq-ondas" viewBox="0 0 120 52"><path class="onda o3" d="M14 46a64 64 0 0 1 92 0"/><path class="onda o2" d="M32 46a40 40 0 0 1 56 0"/><path class="onda" d="M48 46a17 17 0 0 1 24 0"/></svg>
       <div class="tel">
         <div class="tel-cab"><b>Mi casa</b><span id="tel-hora">Hoy · 21:42</span></div>
         <div class="estado">
@@ -206,6 +209,89 @@
     <li><svg><use href="#i-soporte"/></svg>Soporte IT</li>
   </ul>
 </div>
+
+<section class="sec marca-sec" aria-labelledby="h-vista">
+  <div class="c">
+    <div class="vista-ojo"><div class="ojo" aria-hidden="true"><svg viewBox="60 130 680 460">
+  <defs><radialGradient id="iris" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#5fe0b6"/><stop offset=".55" stop-color="#0f9d75"/><stop offset="1" stop-color="#0a5f47"/></radialGradient>
+  <clipPath id="almendra"><path d="M90 430C200 292 600 292 710 430C600 568 200 568 90 430Z"/></clipPath></defs>
+  <g fill="none" stroke="#5fe0b6" stroke-width="14" stroke-linecap="round">
+    <path class="onda" d="M350 250a70 70 0 0 1 100 0"/><path class="onda o2" d="M310 205a128 128 0 0 1 180 0"/><path class="onda o3" d="M270 160a186 186 0 0 1 260 0"/>
+  </g>
+  <g class="parpado">
+    <path d="M90 430C200 292 600 292 710 430C600 568 200 568 90 430Z" fill="rgba(15,157,117,.06)" stroke="#0f9d75" stroke-width="3"/>
+    <g clip-path="url(#almendra)">
+      <circle class="anillo2" cx="400" cy="430" r="150" fill="none" stroke="#5fe0b6" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="2 10"/>
+      <g class="pupila">
+        <circle cx="400" cy="430" r="96" fill="url(#iris)" opacity=".9"/>
+        <circle class="anillo" cx="400" cy="430" r="78" fill="none" stroke="#e7fff6" stroke-opacity=".35" stroke-width="2" stroke-dasharray="14 8"/>
+        <circle cx="400" cy="430" r="40" fill="#0b0d0e"/>
+        <circle cx="384" cy="414" r="10" fill="#ffffff" opacity=".85"/>
+      </g>
+    </g>
+  </g>
+</svg></div></div>
+    <div class="vista-txt rev">
+      <span class="eti-v">Velia</span>
+      <h2 id="h-vista">Siempre <em>a la vista</em></h2>
+      <p>Velia nació para que veas lo que pasa en tu casa o tu empresa, y para que sepas en qué está cada pedido. Así trabajamos:</p>
+      <ul class="pilares">
+        <li><b>Miramos antes de instalar</b><span>Relevamos el lugar y diseñamos dónde va cada equipo.</span></li>
+        <li><b>Todo queda a la vista</b><span>Cada caso tiene número, responsable y estado en el portal.</span></li>
+        <li><b>Seguimos después</b><span>Mantenimiento y soporte con el mismo equipo que instaló.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec plano-sec" id="plano" aria-labelledby="h-plano">
+  <div class="c">
+    <div class="cab rev"><span class="eti">Diseño a medida</span><h2 id="h-plano">Primero el plano, después la instalación</h2>
+    <p>Relevamos el lugar y diseñamos dónde va cada equipo para que no queden puntos ciegos. Prende y apaga cada capa del plano de ejemplo.</p></div>
+    <div class="plano rev">
+      <div class="plano-lienzo"><span class="plano-rot">Plano de ejemplo · comercio</span><svg viewBox="0 0 640 420" role="img" aria-labelledby="plano-tit plano-desc">
+ <title id="plano-tit">Plano de ejemplo de un comercio con su instalación de seguridad</title>
+ <desc id="plano-desc">Salón, caja, depósito, garaje y cocina, con la ubicación de cámaras, sensores, puntos de Wi-Fi y control de acceso.</desc>
+ <g fill="none" stroke="#0e1110" stroke-width="5" stroke-linecap="square">
+  <path d="M20 20H620V400H20V160M20 104V20"/>
+  <path d="M300 20V150M300 196V240M20 240H130M176 240H300V400M300 240H420M466 240H620M460 20V120M460 166V240"/>
+ </g>
+ <g stroke="#0e1110" stroke-width="1.5" fill="none" opacity=".55">
+  <path d="M20 104A56 56 0 0 1 76 160" stroke-dasharray="3 3"/><path d="M130 240A46 46 0 0 0 176 194"/><path d="M300 150A46 46 0 0 1 346 196"/><path d="M420 240A46 46 0 0 0 466 194"/><path d="M460 120A46 46 0 0 0 506 166"/>
+ </g>
+ <g stroke="#2b7de9" stroke-width="7"><path d="M90 20H210M360 20H420M520 20H580M620 300V360"/></g>
+ <g class="p-hab"><text x="40" y="52">Salón</text><text x="318" y="52">Caja / oficina</text><text x="478" y="52">Depósito</text><text x="40" y="272">Garaje</text><text x="318" y="272">Cocina</text><text x="26" y="96" font-size="9">Entrada</text></g>
+ <g class="p-capa" data-capa="cam" fill="#0f9d75">
+  <path class="p-cono" d="M32 32L240 120L140 228Z" fill-opacity=".2"/><path class="p-cono" d="M448 32L310 120L380 190Z" fill-opacity=".2"/>
+  <path class="p-cono" d="M608 32L470 150L600 228Z" fill-opacity=".2"/><path class="p-cono" d="M32 388L250 300L150 252Z" fill-opacity=".2"/>
+  <g><rect x="24" y="24" width="16" height="16"/><rect x="440" y="24" width="16" height="16"/><rect x="600" y="24" width="16" height="16"/><rect x="24" y="380" width="16" height="16"/></g>
+ </g>
+ <g class="p-capa" data-capa="sen" fill="#ffcc00" stroke="#0e1110" stroke-width="2">
+  <circle class="p-sen" cx="280" cy="40" r="7"/><circle class="p-sen" cx="600" cy="220" r="7"/><circle class="p-sen" cx="600" cy="380" r="7"/><circle class="p-sen" cx="280" cy="380" r="7"/>
+  <rect x="24" y="126" width="10" height="16"/><rect x="606" y="322" width="10" height="16"/>
+ </g>
+ <g class="p-capa" data-capa="wifi" fill="#2b7de9">
+  <circle class="p-onda" cx="200" cy="140" r="95" fill-opacity=".14"/><circle cx="200" cy="140" r="8"/>
+  <circle class="p-onda" cx="470" cy="320" r="95" fill-opacity=".14"/><circle cx="470" cy="320" r="8"/>
+ </g>
+ <g class="p-capa" data-capa="acc" fill="#e8553c" stroke="#0e1110" stroke-width="2">
+  <rect x="34" y="166" width="14" height="20"/><rect x="474" y="172" width="14" height="20"/>
+ </g>
+</svg></div>
+      <div class="plano-panel">
+        <h3>Qué lleva este local</h3>
+        <div class="capas" role="group" aria-label="Capas del plano">
+          <button class="capa" data-capa="cam" aria-pressed="true"><i></i>Cámaras<b>4</b></button>
+          <button class="capa" data-capa="sen" aria-pressed="true"><i></i>Sensores de alarma<b>6</b></button>
+          <button class="capa" data-capa="wifi" aria-pressed="true"><i></i>Puntos de Wi-Fi<b>2</b></button>
+          <button class="capa" data-capa="acc" aria-pressed="true"><i></i>Control de acceso<b>2</b></button>
+        </div>
+        <p class="plano-nota">Cada lugar es distinto: este plano es solo un ejemplo. El tuyo lo diseñamos después de verlo.</p>
+        <button class="btn btn-p" data-tipo="presupuesto" data-cat="Cámaras / CCTV">Quiero un diseño para mi lugar <svg><use href="#i-flecha"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="sec" id="servicios" aria-labelledby="h-serv">
   <div class="c">
@@ -535,6 +621,7 @@
     <div>
       <img src="assets/logo-blanco-h.svg" alt="Velia" width="115" height="40" loading="lazy">
       <p>Seguridad electrónica e IT para hogares y empresas en Uruguay. Una marca de Datanet Uruguay.</p>
+      <div class="firma"><svg viewBox="0 0 44 32" aria-hidden="true"><path d="M15 9a10 10 0 0 1 14 0M11 5a16 16 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M2 22c5-7 12-10 20-10s15 3 20 10c-5 7-12 9-20 9s-15-2-20-9z" fill="currentColor"/><circle cx="22" cy="22" r="5" fill="#111214"/></svg>Siempre a la vista</div>
       <div class="redes">
         <a data-red="instagram" class="oculto" href="#" target="_blank" rel="noopener" aria-label="Instagram de Velia"><svg><use href="#i-ig"/></svg></a>
         <a data-red="linkedin" class="oculto" href="#" target="_blank" rel="noopener" aria-label="LinkedIn de Velia"><svg><use href="#i-in"/></svg></a>

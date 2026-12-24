@@ -1,0 +1,99 @@
+/* =====================================================================
+   Velia · sello de marca
+   Elementos propios tomados del logo: el ojo, las ondas de señal y el ícono
+   cuadrado redondeado. Se carga después de estilo.css y gestion.css.
+   ===================================================================== */
+
+/* Ícono de la marca (cuadrado redondeado verde, como el logo) en tarjetas y listas */
+.ico{background:linear-gradient(155deg,#16b386,#0b7f5f);color:#fff;border-radius:15px;box-shadow:0 6px 16px rgba(15,157,117,.28),inset 0 1px 0 rgba(255,255,255,.25)}
+.feats .ico{background:linear-gradient(155deg,#16b386,#0b7f5f);color:#fff}
+.canales .ico{border-radius:13px}
+
+/* Rótulo de sección con el ojo de Velia */
+.cab .eti{display:inline-flex;align-items:center;gap:9px}
+.cab .eti::before{content:"";width:22px;height:16px;flex-shrink:0;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 32'%3E%3Cpath d='M15 9a10 10 0 0 1 14 0M11 5a16 16 0 0 1 22 0' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M2 22c5-7 12-10 20-10s15 3 20 10c-5 7-12 9-20 9s-15-2-20-9z' fill='%23000'/%3E%3Ccircle cx='22' cy='22' r='5' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 32'%3E%3Cpath d='M15 9a10 10 0 0 1 14 0M11 5a16 16 0 0 1 22 0' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M2 22c5-7 12-10 20-10s15 3 20 10c-5 7-12 9-20 9s-15-2-20-9z' fill='%23000'/%3E%3Ccircle cx='22' cy='22' r='5' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Títulos con el «vel·ia» de dos tonos */
+.hero h1 em{background:linear-gradient(90deg,#5fe0b6,#0f9d75);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ===== El ojo de Velia ===== */
+.maq-ondas{display:block;width:140px;margin:0 auto 8px;overflow:visible}
+.maq-ondas path,.ojo .ondas path{fill:none;stroke:#5fe0b6;stroke-width:7;stroke-linecap:round}
+.onda{animation:senal 2.4s ease-in-out infinite;opacity:.15}
+.onda.o2{animation-delay:.3s}.onda.o3{animation-delay:.6s}
+@keyframes senal{0%,100%{opacity:.14}35%{opacity:.9}}
+
+.marca-sec{background:linear-gradient(180deg,var(--tinta-2),var(--tinta));color:#fff;overflow:hidden;position:relative}
+.marca-sec::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-75%,-50%);background:radial-gradient(circle,rgba(15,157,117,.22),transparent 60%)}
+.marca-sec .c{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media (max-width:900px){.marca-sec .c{grid-template-columns:1fr;gap:10px}}
+.vista-ojo{max-width:560px;width:100%;margin-inline:auto}
+.ojo svg{width:100%;height:auto;overflow:visible;display:block}
+.ojo .anillo{transform-origin:400px 430px;animation:girar 60s linear infinite}
+.ojo .anillo2{transform-origin:400px 430px;animation:girar 90s linear infinite reverse}
+@keyframes girar{to{transform:rotate(360deg)}}
+.ojo .pupila{transition:transform .2s ease-out}
+.ojo .parpado{transform-origin:400px 430px;animation:parpadeo 7s infinite}
+@keyframes parpadeo{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.eti-v{display:inline-block;font:700 .8rem var(--f-txt);letter-spacing:.12em;text-transform:uppercase;color:var(--menta);margin-bottom:10px}
+.vista-txt h2 em{font-style:normal;background:linear-gradient(90deg,#5fe0b6,#0f9d75);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vista-txt p{color:#c9ced3;font-size:1.08rem}
+.pilares{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.pilares li{padding:14px 16px 14px 18px;border-left:3px solid var(--verde);background:rgba(255,255,255,.04);border-radius:0 14px 14px 0}
+.pilares b{display:block;font:700 1.12rem var(--f-tit);color:#fff}
+.pilares span{color:#b6bcc2;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){.ojo *,.onda{animation:none!important}}
+
+/* Ondas de señal como separador entre secciones */
+.sec-sep{display:flex;justify-content:center;padding:6px 0;background:transparent}
+.sec-sep svg{width:64px;height:28px;color:var(--verde)}
+
+/* La «mirada»: las tarjetas se iluminan donde pasa el cursor */
+.tarj,.pub,.paso,.plan,.cli{--mx:50%;--my:0%}
+.tarj::before,.pub::before,.plan::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;
+  background:radial-gradient(260px circle at var(--mx) var(--my),rgba(15,157,117,.11),transparent 70%)}
+.tarj:hover::before,.pub:hover::before,.plan:hover::before{opacity:1}
+.pub,.paso{position:relative}
+
+/* Botón principal con el brillo de la marca */
+.btn-p{background:linear-gradient(155deg,#16b386,#0b7f5f)}
+.btn-p:hover{background:linear-gradient(155deg,#13a57b,#096c51)}
+
+/* Monitor de cámaras: borde con el gesto del logo */
+.tel{border-radius:30px 30px 30px 8px}
+
+/* ===== Plano interactivo, en el estilo de la marca ===== */
+.plano-sec{background:var(--fondo);position:relative}
+.plano-sec .c{position:relative}
+.plano{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.9fr);gap:0;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:var(--tinta-2);box-shadow:0 24px 60px rgba(17,18,20,.18)}
+@media (max-width:900px){.plano{grid-template-columns:1fr}}
+.plano-lienzo{position:relative;min-width:0;background:#f4f7f6;background-image:linear-gradient(rgba(15,157,117,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(15,157,117,.08) 1px,transparent 1px);background-size:20px 20px}
+.plano-lienzo svg{display:block;width:100%;height:auto}
+.plano-rot{position:absolute;left:12px;top:12px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--tinta);color:var(--menta);padding:6px 10px;border-radius:999px}
+.plano-panel{padding:24px;display:flex;flex-direction:column;gap:14px}
+.plano-panel h3{margin:0;color:#fff}
+.capas{display:grid;gap:8px}
+.capa{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);border-radius:14px;padding:11px 14px;cursor:pointer;font:600 .92rem/1.2 var(--f-txt);color:#cfd4d8;text-align:left;min-height:48px;transition:background .15s,border-color .15s}
+.capa:hover{background:rgba(255,255,255,.08)}
+.capa i{width:16px;height:16px;border-radius:5px;opacity:.45}
+.capa b{font:700 1.3rem/1 var(--f-tit);color:#fff}
+.capa[aria-pressed=true]{border-color:rgba(95,224,182,.5);background:rgba(15,157,117,.16);color:#fff}
+.capa[aria-pressed=true] i{opacity:1}
+.capa[data-capa=cam] i{background:#0f9d75}.capa[data-capa=sen] i{background:#f5b700}.capa[data-capa=wifi] i{background:#2b7de9}.capa[data-capa=acc] i{background:#e8553c}
+.plano-nota{font-size:.88rem;color:#9aa1a8;margin:0}
+.p-capa{transition:opacity .35s}
+.p-capa.off{opacity:0;pointer-events:none}
+.p-cono{animation:barrido 5s ease-in-out infinite alternate}
+@keyframes barrido{from{opacity:.55}to{opacity:1}}
+.p-onda{animation:ondaw 2.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ondaw{from{transform:scale(.35);opacity:.8}to{transform:scale(1);opacity:0}}
+.p-sen{animation:parp 1.6s steps(2) infinite}
+@keyframes parp{50%{opacity:.35}}
+.p-hab{font:600 11px var(--f-txt);letter-spacing:.06em;text-transform:uppercase;fill:#6b7078}
+@media (prefers-reduced-motion:reduce){.p-cono,.p-onda,.p-sen{animation:none}}
+
+/* Firma en el pie */
+.firma{display:flex;align-items:center;gap:10px;color:var(--menta);font:700 1.05rem var(--f-tit);margin-top:14px}
+.firma svg{width:34px;height:24px}

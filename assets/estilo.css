@@ -1,11 +1,12 @@
 /* Velia · sitio público — estilos */
-/* Fuentes alojadas en el sitio (Inter y Quicksand, licencia SIL OFL) */
+/* Fuentes alojadas en el sitio (Inter y Manrope, licencia SIL OFL) */
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(fuentes/manrope-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(fuentes/manrope-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url(fuentes/manrope-latin-800-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fuentes/inter-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fuentes/inter-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fuentes/inter-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fuentes/inter-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Quicksand';font-style:normal;font-weight:600;font-display:swap;src:url(fuentes/quicksand-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Quicksand';font-style:normal;font-weight:700;font-display:swap;src:url(fuentes/quicksand-latin-700-normal.woff2) format('woff2')}
 :root{
   --verde:#0f9d75; --verde-2:#0b7f5f; --verde-claro:#e7f6f1; --menta:#5fe0b6;
   --tinta:#111214; --tinta-2:#1b1d21; --tinta-3:#24272c;
@@ -13,7 +14,7 @@
   --rojo:#d4380d; --azul:#1d6fd8;
   --r:16px; --r-s:10px; --sombra:0 1px 2px rgba(17,18,20,.06),0 8px 24px rgba(17,18,20,.08);
   --ancho:1180px;
-  --f-tit:"Quicksand",ui-rounded,system-ui,sans-serif;
+  --f-tit:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --f-txt:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -22,7 +23,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font:16px/1.6 var(--f-txt);color:var(--tinta);background:var(--blanco);-webkit-font-smoothing:antialiased}
 img,svg{max-width:100%;display:block}
 a{color:var(--verde-2)}
-h1,h2,h3{font-family:var(--f-tit);font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0 0 .5em}
+h1,h2,h3{font-family:var(--f-tit);font-weight:800;line-height:1.12;letter-spacing:-.025em;margin:0 0 .5em}
 h1{font-size:clamp(2.2rem,5.4vw,3.9rem)}
 h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
 h3{font-size:1.25rem}

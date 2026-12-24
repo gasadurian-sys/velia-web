@@ -26,9 +26,11 @@
 <link rel="apple-touch-icon" href="/icons/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fuentes/quicksand-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fuentes/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/estilo.css">
 <link rel="stylesheet" href="/assets/gestion.css">
+<link rel="stylesheet" href="/assets/marca.css">
+<link rel="stylesheet" href="/assets/claro.css">
 <script>document.documentElement.classList.remove('no-js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://velia.uy/sistema-de-gestion/#app", "name": "Velia Gestión", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Mesa de ayuda y PSA", "operatingSystem": "Web", "inLanguage": "es", "url": "https://velia.uy/sistema-de-gestion/", "description": "Tickets de incidentes y requerimientos, presupuestos con aprobación online, contratos con tiempos de respuesta y portal de clientes. En español, con pesos, dólares e IVA.", "image": "https://velia.uy/assets/og/sistema-de-gestion.png", "featureList": ["Tickets de incidentes y requerimientos numerados", "Portal de clientes", "Presupuestos con catálogo, margen, mano de obra e IVA", "Aprobación de presupuestos por enlace", "Contratos con horas incluidas y tiempos de respuesta", "Resumen mensual y cobros", "Wiki interna", "Verificación en dos pasos"], "publisher": {"@id": "https://velia.uy/#empresa", "@type": "Organization", "name": "Velia", "url": "https://velia.uy/"}, "offers": [{"@type": "Offer", "name": "Plan Esencial", "price": "865", "priceCurrency": "UYU", "description": "Por usuario y por mes, más IVA. Mínimo 2 usuarios.", "url": "https://velia.uy/sistema-de-gestion/#planes"}, {"@type": "Offer", "name": "Plan Completo", "price": "1240", "priceCurrency": "UYU", "description": "Por usuario y por mes, más IVA. Mínimo 2 usuarios.", "url": "https://velia.uy/sistema-de-gestion/#planes"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://velia.uy/"}, {"@type": "ListItem", "position": 2, "name": "Sistema de gestión", "item": "https://velia.uy/sistema-de-gestion/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Necesito instalar algo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Velia Gestión funciona en el navegador, desde la computadora o el celular. Tus técnicos y tus clientes entran con su correo y contraseña."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre un incidente y un requerimiento?", "acceptedAnswer": {"@type": "Answer", "text": "Un incidente es algo que dejó de funcionar y hay que restablecer (por ejemplo, una cámara sin imagen). Un requerimiento es un pedido nuevo (por ejemplo, instalar un equipo). El sistema los numera por separado: I-2026-0001 y R-2026-0001."}}, {"@type": "Question", "name": "¿Mis datos están seguros?", "acceptedAnswer": {"@type": "Answer", "text": "Los datos de presupuestos y de tu empresa se cifran en el navegador antes de guardarse. Puedes activar la verificación en dos pasos con Microsoft o Google Authenticator, y la sesión se cierra sola tras 15 minutos sin uso."}}, {"@type": "Question", "name": "¿Puedo cargar mi lista de precios?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Pegas filas de Excel o subes un CSV con código, descripción, unidad, precio y proveedor. Si un código ya existe, se actualiza el precio."}}, {"@type": "Question", "name": "¿Sirve si recién empiezo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: está pensado para equipos chicos que hoy trabajan con WhatsApp, correos y planillas. Empiezas con el plan Esencial desde 2 usuarios y pasas al Completo o sumas el portal cuando lo necesites."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "El plan Esencial cuesta $ 865 y el Completo $ 1.240 por usuario y por mes, más IVA, con un mínimo de 2 usuarios (administrador y técnico). El portal de clientes se cotiza aparte."}}, {"@type": "Question", "name": "¿Mis presupuestos salen con mi marca?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cargas el nombre, los datos y el logo de tu empresa, y salen en los presupuestos en PDF y en los correos."}}]}]}</script>
 </head>
@@ -73,7 +75,7 @@
 </svg>
 <header class="top" id="top">
   <div class="c">
-    <a class="marca" href="/" aria-label="Velia, inicio"><img src="/assets/logo-blanco-h.svg" alt="Velia" width="112" height="39"></a>
+    <a class="marca" href="/" aria-label="Velia, inicio"><img src="/assets/logo-h.svg" alt="Velia" width="112" height="39"></a>
     <nav class="nav" id="nav" aria-label="Principal">
       <a href="/#servicios">Servicios</a>
       <a href="/#pantallas">Pantallas</a>
@@ -85,10 +87,10 @@
       <a class="solo-movil" href="https://app.velia.uy/">Ingresar al portal →</a>
     </nav>
     <div class="acc">
-      <a class="btn btn-s btn-chico" href="https://app.velia.uy/" style="color:#fff;border-color:rgba(255,255,255,.3)"><svg><use href="/#i-entrar"/></svg>Ingresar</a>
+      <a class="btn btn-s btn-chico" href="https://app.velia.uy/" style="color:#fff;border-color:rgba(255,255,255,.3)"><svg><use href="#i-entrar"/></svg>Ingresar</a>
       <a class="btn btn-p btn-chico" href="/#contacto" data-tipo="presupuesto">Pedir presupuesto</a>
     </div>
-    <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg><use href="/#i-menu"/></svg></button>
+    <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
   </div>
 </header>
 <main id="principal">
@@ -203,10 +205,11 @@
     <div>
       <img src="/assets/logo-blanco-h.svg" alt="Velia" width="115" height="40" loading="lazy">
       <p>Seguridad electrónica e IT para hogares y empresas en Uruguay. Una marca de Datanet Uruguay.</p>
+      <div class="firma"><svg viewBox="0 0 44 32" aria-hidden="true"><path d="M15 9a10 10 0 0 1 14 0M11 5a16 16 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M2 22c5-7 12-10 20-10s15 3 20 10c-5 7-12 9-20 9s-15-2-20-9z" fill="currentColor"/><circle cx="22" cy="22" r="5" fill="#111214"/></svg>Siempre a la vista</div>
       <div class="redes">
-        <a data-red="instagram" class="oculto" href="/#" target="_blank" rel="noopener" aria-label="Instagram de Velia"><svg><use href="/#i-ig"/></svg></a>
-        <a data-red="linkedin" class="oculto" href="/#" target="_blank" rel="noopener" aria-label="LinkedIn de Velia"><svg><use href="/#i-in"/></svg></a>
-        <a data-red="whatsapp" class="oculto" href="/#" target="_blank" rel="noopener" aria-label="WhatsApp de Velia"><svg><use href="/#i-wa"/></svg></a>
+        <a data-red="instagram" class="oculto" href="/#" target="_blank" rel="noopener" aria-label="Instagram de Velia"><svg><use href="#i-ig"/></svg></a>
+        <a data-red="linkedin" class="oculto" href="/#" target="_blank" rel="noopener" aria-label="LinkedIn de Velia"><svg><use href="#i-in"/></svg></a>
+        <a data-red="whatsapp" class="oculto" href="/#" target="_blank" rel="noopener" aria-label="WhatsApp de Velia"><svg><use href="#i-wa"/></svg></a>
       </div>
     </div>
     <div>

@@ -185,6 +185,34 @@ const VELIA = {
     reloj(); setInterval(reloj, 1000);
   }
 
+  // Sello de marca: el ojo de Velia sigue al cursor y las tarjetas se iluminan donde pasa
+  const pupila = $('.ojo .pupila'), ojoSvg = $('.ojo svg');
+  if (pupila && ojoSvg && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    let pend = null;
+    addEventListener('pointermove', e => {
+      if (pend) return;
+      pend = requestAnimationFrame(() => {
+        pend = null;
+        const r = ojoSvg.getBoundingClientRect();
+        if (!r.width) return;
+        const cx = r.left + r.width * .5, cy = r.top + r.height * .652;
+        const dx = e.clientX - cx, dy = e.clientY - cy, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 500);
+        pupila.style.transform = `translate(${(dx / d) * 44 * k}px, ${(dy / d) * 22 * k}px)`;
+      });
+    }, { passive: true });
+  }
+  $$('.tarj, .pub, .plan').forEach(c => c.addEventListener('pointermove', e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, { passive: true }));
+
+  // Plano interactivo: prender y apagar capas
+  $$('.capa[data-capa]').forEach(b => b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', on);
+    $$(`.p-capa[data-capa="${b.dataset.capa}"]`).forEach(g => g.classList.toggle('off', !on));
+  }));
+
   // Menú móvil
   const top = $('#top'), menu = $('#menu');
   if (menu) {
